@@ -22,9 +22,9 @@ Create and edit valid Wiki Flavored Markdown. It's extends CommonMark and GFM wi
 ## Internal Links (Wikilinks)
 
 ```markdown
-[[Note Name]]                          Link to note
-[[Note Name|Display Text]]             Custom display text
-[[Note Name#Heading]]                  Link to heading
+[[path/to/Note Name.ext]]                          Link to note
+[[path/to/Note Name.ext|Display Text]]             Custom display text
+[[path/to/Note Name.ext#Heading]]                  Link to heading
 ```
 
 NO `^block-id`(like obsidian), It require an indexer. Bad for cli tools like rg.
@@ -34,8 +34,8 @@ NO `^block-id`(like obsidian), It require an indexer. Bad for cli tools like rg.
 Prefix any wikilink with `!` to embed its content inline:
 
 ```markdown
-![[Note Name]]                         Embed full note
-![[Note Name#Heading]]                 Embed section
+![[path/to/Note Name.ext]]                         Embed full note
+![[path/to/Note Name.ext#Heading]]                 Embed section
 ![[image.png]]                         Embed image
 ![[image.png|300]]                     Embed image with width
 ![[document.pdf#page=3]]               Embed PDF page
@@ -114,7 +114,7 @@ graph TD
     B -->|No| D[Do that]
 ```
 ````
-
+图表上的非英文名称和有特殊符号的字符串都应该用 "" 包裹，比如："中文的名字"、"Main.main()"
 To link Mermaid nodes to Any notes, add `class NodeName internal-link;`.
 
 ## Complete Example

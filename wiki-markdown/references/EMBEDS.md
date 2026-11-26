@@ -3,8 +3,8 @@
 ## Embed Notes
 
 ```markdown
-![[Note Name]]
-![[Note Name#Heading]]
+![[path/to/Note Name.ext]]
+![[path/to/Note Name.ext#Heading]]
 
 ```
 
